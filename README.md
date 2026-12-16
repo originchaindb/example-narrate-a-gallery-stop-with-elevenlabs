@@ -69,7 +69,7 @@ WHERE approved = 1
 ORDER BY position;
 ```
 
-Fetch approved lines in order. The project turns these lines into a script you can preview before choosing to send it to Eleven Labs.
+Fetch approved lines in order. The project turns these lines into a script you can preview before choosing to send it to ElevenLabs.
 
 ```json
 [
