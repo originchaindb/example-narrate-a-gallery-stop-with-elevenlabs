@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Fossil",
+    "position": 2,
+    "body": "Find the spiral",
+    "approved": 1
+  },
+  {
+    "id": "Shell",
+    "position": 1,
+    "body": "Look at the ridges",
+    "approved": 1
+  },
+  {
+    "id": "Draft",
+    "position": 3,
+    "body": "Future work",
+    "approved": 0
+  }
+]
