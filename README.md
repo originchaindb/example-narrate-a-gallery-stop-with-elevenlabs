@@ -1,6 +1,6 @@
 # Narrate a gallery stop with ElevenLabs
 
-**Audio tourism** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3801) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#narrate-a-gallery-stop-with-elevenlabs)
+**Audio tourism** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3801)
 
 **Which words should visitors hear first?** A gallery can turn approved exhibit notes into an audio guide. Storing the order with the text makes it easy to update a stop before recording.
 
